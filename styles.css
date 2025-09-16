@@ -1,0 +1,63 @@
+
+body{
+    background-image:url(gnn.png);
+    background-size: cover;
+}
+table{
+    background-color:azure;
+    width: 1cm;
+    height:2cm;
+    border:1px inset;
+    border-radius: 20px ;
+    margin-top: 3cm;
+    border-color:white;
+
+   }
+  button{
+   
+    width:2cm;
+    height:2cm;
+    border:1px inset;
+    border-color: azure;
+    font-size: larger;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    
+
+  } 
+  
+  #input
+  {width:8.5cm;
+    height:0.9cm;
+font-family:'Times New Roman', Times, serif;
+   font-size:xx-large;
+   text-align: right;
+   border-radius: 0.2cm;
+   border-color:white;
+   border:1px inset;
+  }
+  .AC{
+ background-color:honeydew;
+  }
+  .AC:hover{
+    background-color: rgba(254, 34, 34, 0.942);
+  }
+  .number{
+     background-color:honeydew;
+  }
+  .number:hover{
+    background-color: rgb(193, 231, 245);}
+  .oper{
+     background-color:honeydew;
+  }
+  .oper:hover{
+    background-color:rgb(171, 249, 228);
+   } .ans{
+    background-color: honeydew;
+
+    }
+    .ans:hover{
+      background-color:rgba(47, 255, 116, 0.896)
+    }
+
+  
