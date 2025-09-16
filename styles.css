@@ -1,63 +1,76 @@
 
 body{
-    background-image:url(gnn.png);
+    background-image:url(gggggn.png);
     background-size: cover;
 }
 table{
-    background-color:azure;
-    width: 1cm;
-    height:2cm;
+    background-color:black;
+    width: 90px;
+    height:50px;
     border:1px inset;
     border-radius: 20px ;
     margin-top: 3cm;
     border-color:white;
+     padding:10px;
+     border-spacing:0.2cm;
 
    }
   button{
    
-    width:2cm;
-    height:2cm;
+    width:50px;
+    height:50px;
     border:1px inset;
     border-color: azure;
-    font-size: larger;
+    font-size:medium;
     text-align: center;
     font-family:'Times New Roman', Times, serif;
+    color:black;
+    border-radius: 0.9cm;
+    box-shadow: inset;
+    
+   
+   
+    
     
 
   } 
   
   #input
-  {width:8.5cm;
-    height:0.9cm;
+  {width:6cm;
+    height:1cm;
 font-family:'Times New Roman', Times, serif;
-   font-size:xx-large;
+   font-size:x-large;
    text-align: right;
-   border-radius: 0.2cm;
+   border-radius: 0.7cm;
    border-color:white;
    border:1px inset;
+   padding: 5px;
+
+
   }
   .AC{
- background-color:honeydew;
+ background-color:rgb(252, 138, 252);
   }
   .AC:hover{
     background-color: rgba(254, 34, 34, 0.942);
   }
   .number{
-     background-color:honeydew;
+     background-color:rgb(241, 210, 255);
   }
   .number:hover{
-    background-color: rgb(193, 231, 245);}
+    background-color: rgb(102, 252, 252);}
   .oper{
-     background-color:honeydew;
+     background-color:rgb(241, 210, 255);
   }
   .oper:hover{
-    background-color:rgb(171, 249, 228);
+    background-color:#9bedea;
    } .ans{
-    background-color: honeydew;
+    background-color:rgb(252, 138, 252) ;
 
     }
     .ans:hover{
-      background-color:rgba(47, 255, 116, 0.896)
+      background-color:rgba(170, 247, 196, 0.896)
     }
+  
 
   
