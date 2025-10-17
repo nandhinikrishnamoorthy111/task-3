@@ -1,7 +1,9 @@
 
 body{
     background-image:url(ng.png);
-    background-size: cover;
+    background-size:cover;
+    margin-top: 20px;
+    
 }
 table{
     background-color:black;
@@ -20,19 +22,13 @@ table{
     width:50px;
     height:50px;
     border:1px inset;
-    border-color: azure;
+    border-color: rgb(6, 6, 6);
     font-size:medium;
     text-align: center;
     font-family:'Times New Roman', Times, serif;
     color:black;
     border-radius: 0.9cm;
-    box-shadow: inset;
-    
-   
-   
-    
-    
-
+    box-shadow: none;
   } 
   
   #input
@@ -43,7 +39,7 @@ font-family:'Times New Roman', Times, serif;
    text-align: right;
    border-radius: 0.7cm;
    border-color:white;
-   border:1px inset;
+   border:1px none;
    padding: 5px;
 
 
@@ -58,18 +54,18 @@ font-family:'Times New Roman', Times, serif;
      background-color:rgb(241, 210, 255);
   }
   .number:hover{
-    background-color: rgb(102, 252, 252);}
+    background-color: rgb(210, 63, 247);}
   .oper{
      background-color:rgb(241, 210, 255);
   }
   .oper:hover{
-    background-color:#9bedea;
+    background-color:#7c3f88;
    } .ans{
     background-color:rgb(252, 138, 252) ;
 
     }
     .ans:hover{
-      background-color:rgba(170, 247, 196, 0.896)
+      background-color:rgba(60, 230, 117, 0.896)
     }
   
 
